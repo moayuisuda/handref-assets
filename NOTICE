@@ -22848,7 +22848,8 @@ static_assertions
 
 =================
 stb
-This software is available under 2 licenses -- choose whichever you prefer.
+The software libraries in this repository are in the public domain. Most
+of them are also available under the MIT license -- choose whichever you prefer.
 ------------------------------------------------------------------------------
 ALTERNATIVE A - MIT License
 Copyright (c) 2017 Sean Barrett
